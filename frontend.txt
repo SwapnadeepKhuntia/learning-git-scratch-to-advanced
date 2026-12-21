@@ -1,3 +1,5 @@
 navbar is added
 
 main content is updated
+
+footer is very good
